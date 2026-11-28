@@ -6,10 +6,10 @@ app = Flask(__name__)
 app.register_blueprint(api_bp)
 
 # Student information
-student_name = "Maicol Mercado"
+student_name = "Rosa Rodriguez"
 student_code = "STU-001"
-training_program = "Programación de Software"
-institution = "SENA"
+training_program = "ingenieria de sistemas"
+institution = "universidad libre"
 project_name = "Student Project"
 
 print("STUDENT INFORMATION")
